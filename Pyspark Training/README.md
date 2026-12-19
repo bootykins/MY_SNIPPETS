@@ -106,3 +106,40 @@ Data Lake house removes data warehouse and BI connects to Data Lake through Meta
 ## Resource Manager (Spark standalone | YARN | Kubernetes)
 ## Compute Cluster (Hadoop | AWS | Azure | GCP)
 ## HDFS | S3 | ADLS | GCS
+
+Two types of platforms for running spark
+* Cloud Platform
+  * Databricks
+  * EMR
+* On Premise Platform
+  * Cloudera Hadoop
+
+Types of development environments
+  * Notebook - Cloud
+  * Integrated Development Environment (IDE) - Local Machine
+    * Pycharm
+    * VS Code
+
+# Data Bricks
+
+Databricks Data Intelligence Platform is a unified, open analytics platform for building, deploying, sharing, and maintaining enterprise-grade data, analytics, and AI solutions at scale.
+
+login.databricks.com
+
+What is a spark session?
+An entry point to programming spark with the dataframe api
+
+dataframe is a two dimensional structure
+
+like an RDS table, but differs:
+* parallel processing
+* in memory processing, faster
+* schema flexibility
+* fault tolerance, one machine goes down
+
+
+broken into 4 cats:
+* Transformations
+* Actions
+* Dataframe Writer
+* Auxiliary Methods

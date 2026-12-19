@@ -5,6 +5,7 @@ export JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home
 '''
 import os
 os.environ['SPARK_LOCAL_IP'] = '192.168.0.191' 
+os.environ['SPARK_LOCAL_IP'] = '127.0.0.1'
 from pyspark.sql import SparkSession
 
 url = "https://mylink"
@@ -17,3 +18,5 @@ df = spark.read.csv('/Users/scottalexander/Downloads/Govt_Units_2024_Final/Speci
 df.createOrReplaceTempView("tableA")
 
 spark.sql("SELECT count(*) from tableA").show()
+
+spark.stop()
